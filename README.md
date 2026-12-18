@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/license-MIT-2EA44F?style=flat" alt="MIT license">
 </p>
 
-This repo adds the 4.0" E32R40T board to ESP32 Marauder. It builds on [Fr4nkFletcher's Cheap Yellow Display port](https://github.com/Fr4nkFletcher/ESP32-Marauder-Cheap-Yellow-Display), which is based on [justcallmekoko's ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder). Neither upstream supported this board, so I added it as a new board target, `CYD_40`.
+This repo adds the 4.0" E32R40T board to ESP32 Marauder. It builds on [Fr4nkFletcher's Cheap Yellow Display port](https://github.com/Fr4nkFletcher/ESP32-Marauder-Cheap-Yellow-Display), which is based on [justcallmekoko's ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder). Neither had support for this board, so I added it here with help from Claude, `CYD_40`.
 
 The E32R40T is LCDWiki's 4.0" ESP32-32E display module: an ESP32-WROOM-32E with a 320×480 ST7796 SPI panel, resistive touch, and USB-C ([specs](https://www.lcdwiki.com/4.0inch_ESP32-32E_Display)).
 
