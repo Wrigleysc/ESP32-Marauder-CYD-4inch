@@ -95,7 +95,7 @@ Once it's flashed, the board boots straight into Marauder. For features and menu
 ## Credits & license
 
 - **[justcallmekoko](https://github.com/justcallmekoko/ESP32Marauder)** wrote ESP32 Marauder.
-- **[Fr4nkFletcher](https://github.com/Fr4nkFletcher/ESP32-Marauder-Cheap-Yellow-Display)** ported it to the Cheap Yellow Display. Most of the code and the history in this repo are his work.
+- **[Fr4nkFletcher](https://github.com/Fr4nkFletcher/ESP32-Marauder-Cheap-Yellow-Display)** ported it to the Cheap Yellow Display. Most of the code and the history in this repo is his work.
 - **[Wrigleysc](https://github.com/Wrigleysc)** added E32R40T 4.0" support.
 
 The code is released under the [MIT License](LICENSE), the same license as both upstream projects. The libraries bundled in `libraries/` keep their own licenses, which are included in each library's folder.
